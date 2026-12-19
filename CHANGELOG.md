@@ -1,5 +1,9 @@
 # Changelog
 
+## V4 — 19/12/2026 (Escravo)
+- Correção do autotalk: a remontagem antiga quebrava os diálogos automáticos ("!" dourado); refeito preservando o arquivo original, balões dourados e normais confirmados funcionando e traduzidos no Switch.
+- Crédito na tela inicial: "Traduzido pelo Escravo de Obikuni - V4".
+
 ## v3.2 — 19/12/2026 (Escravo)
 - Tradução de 9.176 nomes curtos de itens, Artes, skills, classes e sistema que tinham escapado da v3/v3.1.
 - Confirmada no Switch: boot normal, quase tudo traduzido. Versão recomendada.

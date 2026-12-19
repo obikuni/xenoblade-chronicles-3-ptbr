@@ -9,7 +9,7 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 ## Créditos
 
 - **Tradução original (v3.3.9b): Rodrigo Mafra** — publicada na Elite dos Quatro Traduções (E4T), link acima. História principal, menus principais, missões de herói e demais textos já traduzidos no pacote original são trabalho dele. Todo o trabalho posterior parte do pacote dele.
-- **Complementos v1, v2, v3.1 e v3.2: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
+- **Complementos v1 a V4: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
 - **Testes e publicação: Arthur (obikuni)** — testou cada versão no próprio Switch e relatou os resultados que guiaram as correções.
 
 ## Estado das versões
@@ -21,9 +21,10 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 | v2 | **Confirmada funcionando** | v1 + 2.354 falas (balões ambiente + evento restante) |
 | v3 | **QUEBRADA — não usar** | Crash no boot; nomes/descrições de missão em branco. Mantida só como registro no changelog |
 | v3.1 | Testada no Switch | v2 + 5.512 textos de artes, classes, itens, sistema e descrições, com método de remontagem corrigido |
-| v3.2 | **Confirmada — recomendada** | v3.1 + 9.176 nomes curtos de itens, Artes, skills e classes traduzidos; quase tudo em PT-BR |
+| v3.2 | Confirmada | v3.1 + 9.176 nomes curtos de itens, Artes, skills e classes traduzidos; quase tudo em PT-BR |
+| V4 | **Confirmada — recomendada** | v3.2 + correção do autotalk (balões dourados e normais funcionando traduzidos) e crédito na tela inicial: "Traduzido pelo Escravo de Obikuni - V4" |
 
-A versão recomendada é a **v3.2**, confirmada no Switch traduzindo quase tudo.
+A versão recomendada é a **V4**, confirmada no Switch com autotalk funcionando e quase tudo traduzido.
 
 ## O que cada versão traz
 
@@ -46,6 +47,10 @@ Pacote como recebido, feito para a versão **2.2.0** do jogo conforme o tópico 
 - Causa: nos arquivos de sistema (`game/`), o jogo busca os textos de um jeito que a reordenação da tabela de strings quebra. Nos diálogos o mesmo método funcionou; nos arquivos `game/`, não.
 - A v3 **não deve ser instalada**. Ela fica registrada aqui e no changelog só para mostrar o processo e o erro.
 
+### V4 — Autotalk corrigido (Escravo)
+- A remontagem antiga do `autotalk.bdat` (desde a v2) quebrava o disparo dos diálogos automáticos dos NPCs com "!" dourado. Refeito com o método que preserva o arquivo original: balões dourados e normais funcionando e traduzidos, confirmado no Switch.
+- Crédito na tela inicial alterado para "Traduzido pelo Escravo de Obikuni - V4" (o nome do Mafra permanece nos créditos internos como autor da tradução original).
+
 ### v3.2 — Itens, Artes e skills (Escravo)
 - Varredura dos textos curtos que tinham escapado da v3: 10.874 nomes de itens, Artes, skills, classes e sistema revisados, **9.176 traduzidos** (o restante era nome próprio, sigla ou já estava em português).
 - Confirmada no Switch: boot normal e quase tudo traduzido.
@@ -57,7 +62,7 @@ Pacote como recebido, feito para a versão **2.2.0** do jogo conforme o tópico 
 
 ## Instalação
 
-1. Baixe o zip da versão desejada (recomendado: **v3.2**).
+1. Baixe o zip da versão desejada (recomendado: **V4**).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os mais de 4 mil arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
 3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/010074F013262000` para `010074F013262000_bak`, como backup para voltar atrás em segundos.
 4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/010074F013262000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
@@ -80,7 +85,8 @@ Pacote como recebido, feito para a versão **2.2.0** do jogo conforme o tópico 
 | `TraduXC3V2.zip` | v2 — + balões ambiente e evento | `7d13d544228b5fd45cef51a6b34bd62c10365d04752c44bef8da18481af4425f` |
 | `TraduXC3V3.zip` | v3 — **quebrada, não usar** (só registro) | `ab322cd81487d8bce99b7079304d181cb62f1b232a37712487ded00699d683bf` |
 | `TraduXC3V3.1.zip` | v3.1 — + artes/classes/itens/descrições | `f2a7687fd33dd2510185bb4d6855308afb2e3b5e5da7312cf59a89193e12a6dd` |
-| `TraduXC3V3.2.zip` | v3.2 — + nomes de itens/Artes/skills (**recomendada**) | `e7e01a6331a826407b39eb84e9a206f0ae671c97791e9032f63480f1da090a46` |
+| `TraduXC3V3.2.zip` | v3.2 — + nomes de itens/Artes/skills | `e7e01a6331a826407b39eb84e9a206f0ae671c97791e9032f63480f1da090a46` |
+| `TraduXC3V4.zip` | V4 — autotalk corrigido (**recomendada**) | `5eea6cb2a80f802f9d943c5f3c2c0d312db1d1871fd950b5deaba623b64ae4e5` |
 
 ## Reportar problemas
 
