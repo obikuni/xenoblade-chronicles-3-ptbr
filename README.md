@@ -1,1 +1,81 @@
-# xenoblade-chronicles-3-ptbr
+# Xenoblade Chronicles 3 — Tradução PT-BR (fork não-oficial com IA)
+
+Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Switch), em formato de mod LayeredFS para Atmosphere, a partir do pacote original de **Rodrigo Mafra**.
+
+> **Aviso:** projeto de fã, sem afiliação com Nintendo ou Monolith Soft. Você precisa possuir o jogo original.
+>
+> **Sobre este fork:** a tradução original do Mafra foi feita manualmente, linha por linha, e ele declarou no tópico original que o projeto dele é **0% IA** e que não apoia o uso de IA para acelerar o projeto pessoal dele. Este repositório é um **fork não-oficial, feito com IA** por cima do pacote dele, publicado por Arthur (obikuni) para uso e registro do processo. Não é uma continuação oficial do trabalho do Mafra. Se você quer a tradução dele, vá à fonte: https://e4t.com.br/topico/54-traducao-xenoblade-chronicles-3-future-redeemed/
+
+## Créditos
+
+- **Tradução original (v3.3.9b): Rodrigo Mafra** — publicada na Elite dos Quatro Traduções (E4T), link acima. História principal, menus principais, missões de herói e demais textos já traduzidos no pacote original são trabalho dele. Todo o trabalho posterior parte do pacote dele.
+- **Complementos v1, v2 e v3.1: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
+- **Testes e publicação: Arthur (obikuni)** — testou cada versão no próprio Switch e relatou os resultados que guiaram as correções.
+
+## Estado das versões
+
+| Versão | Estado | Resumo |
+|---|---|---|
+| Original (Mafra v3.3.9b) | Como recebido | História principal e menus em PT-BR; diálogos de NPC/missão, balões ambiente e descrições ainda em inglês |
+| v1 | Testada no Switch | +29.956 falas de diálogo de NPC e missões |
+| v2 | **Confirmada funcionando** | v1 + 2.354 falas (balões ambiente + evento restante) |
+| v3 | **QUEBRADA — não usar** | Crash no boot; nomes/descrições de missão em branco. Mantida só como registro no changelog |
+| v3.1 | Em teste (arquivo de missões confirmado) | v2 + 5.512 textos de artes, classes, itens, sistema e descrições, com método de remontagem corrigido |
+
+Até a v3.1 fechar o teste completo de boot, a versão recomendada é a **v2**.
+
+## O que cada versão traz
+
+### Original — Mafra (v3.3.9b)
+Pacote como recebido, feito para a versão **2.2.0** do jogo conforme o tópico da E4T: história principal e menus principais em PT-BR. O que ainda estava em inglês: conversas de NPC, diálogos de missão, balões ambiente dos NPCs, descrições de missão, artes, classes, itens e textos de sistema.
+
+### v1 — Diálogos de NPC e missões (Escravo)
+- 29.956 falas traduzidas: conversas de NPC (`evt/tlk`, 1.440 arquivos), missões normais (`evt/nq`, 1.158 arquivos) e diálogos de missão (`evt/tq`, 475 arquivos).
+- 2.785 arquivos `.bdat` remontados e validados um a um: IDs, códigos `[ML:...]` e quebras de linha preservados; as 3.743 falas que já estavam em português ficaram intactas.
+- Método: parser/escritor próprio de `.bdat`, extraindo os textos em inglês, traduzindo em lotes por conversa (para manter contexto) e remontando a tabela de textos.
+
+### v2 — Balões ambiente + evento restante (Escravo)
+- +2.354 falas achadas numa varredura de conferência das outras pastas: balõezinhos de conversa ambiente dos NPCs nas colônias (`game/autotalk`, 2.210 falas) e um evento inteiro ainda em inglês (`evt/ev40`, 144 falas).
+- As demais pastas de diálogo (`ask`, `cq`, `fev`, `sq`) já estavam em português no pacote original.
+- Confirmada no Switch: tela de carregamento com "carregando" e jogo rodando.
+
+### v3 — Quebrada (registro do processo)
+- Tentativa de traduzir os 5.512 textos restantes (artes, classes, itens, sistema, descrições de missão e 631 falas soltas das pastas de evento) usando o mesmo método de remontagem da v1/v2.
+- Resultado no Switch: **crash logo no boot**, sem nem mostrar o "carregando"; testando o arquivo de missões isolado, nomes e descrições apareciam **em branco**.
+- Causa: nos arquivos de sistema (`game/`), o jogo busca os textos de um jeito que a reordenação da tabela de strings quebra. Nos diálogos o mesmo método funcionou; nos arquivos `game/`, não.
+- A v3 **não deve ser instalada**. Ela fica registrada aqui e no changelog só para mostrar o processo e o erro.
+
+### v3.1 — Método corrigido (Escravo)
+- Os mesmos 5.512 textos da v3, com prioridade para as **descrições de missões secundárias**, mas com outro método de remontagem: o arquivo original é preservado byte a byte; cada texto traduzido entra **no lugar** do original quando cabe, ou é **acrescentado ao final** da tabela de textos (com o ponteiro atualizado) quando a tradução é maior. Nada é reordenado nem removido.
+- 101 arquivos remontados com esse método.
+- Teste já feito no Switch: o arquivo de missões (`quest.bdat`) isolado passou do carregamento e mostrou **nome e descrição das missões traduzidos corretamente** — exatamente o que a v3 quebrava. O pacote completo está em teste de boot e de artes/classes/itens.
+
+## Instalação
+
+1. Baixe o zip da versão desejada (recomendado: **v2**, até a v3.1 fechar o teste completo).
+2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os mais de 4 mil arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
+3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/010074F013262000` para `010074F013262000_bak`, como backup para voltar atrás em segundos.
+4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/010074F013262000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
+5. Reinicie no Atmosphere e abra o jogo com o idioma em **inglês** — a tradução entra por cima dos textos em inglês (`romfs/bdat/gb`).
+
+## Detalhes técnicos
+
+- Title ID: `010074F013262000`
+- Formato: Atmosphere LayeredFS + plugin Skyline (`libxc3_file_loader.nro`, já incluso no pacote).
+- Os `.bdat` são tabelas binárias da Monolith Soft: linhas com ID, colunas tipadas e textos UTF-8 com códigos de controle (ex.: `[ML:undisp]`) e quebras de linha pensadas para a caixa de diálogo. Não são editáveis como texto puro.
+- Glossário consistente com a tradução original: Colônia, Cidade, Rainha, Cônsul, Relógio de Chamas, éter, Classe, Herói, Afinidade, Artes; mantidos Homecoming, off-seer, Blade, Ferronis, Levnis, Ouroboros, Moebius, Keves, Agnus, Nopon, Iris, Chain Attack e Interlink.
+- Diferença de método entre versões: v1/v2/v3 remontam a tabela de textos do zero (funciona nos diálogos, quebra nos arquivos `game/`); v3.1 preserva o arquivo original e só substitui/acrescenta textos.
+
+## Arquivos e SHA-256
+
+| Arquivo | Versão | SHA-256 |
+|---|---|---|
+| `Traducao_Xenoblade_Chronicles_3_V-3.3.9b_0_ipkz.zip` | Original do Mafra, como recebido | `27f293395fceb0dc7ba7cb42eb543b6c8dfac6d43f5f7f6c0fea71599f4cb69f` |
+| `TraduXC3V1.zip` | v1 — diálogos NPC/missões | `1e6551ac7f4ec754cbb51fe103d50cc8eb221b8c7f2ef1ab0b6280d24d5966b6` |
+| `TraduXC3V2.zip` | v2 — + balões ambiente e evento | `7d13d544228b5fd45cef51a6b34bd62c10365d04752c44bef8da18481af4425f` |
+| `TraduXC3V3.zip` | v3 — **quebrada, não usar** (só registro) | `ab322cd81487d8bce99b7079304d181cb62f1b232a37712487ded00699d683bf` |
+| `TraduXC3V3.1.zip` | v3.1 — + artes/classes/itens/descrições (em teste) | `f2a7687fd33dd2510185bb4d6855308afb2e3b5e5da7312cf59a89193e12a6dd` |
+
+## Reportar problemas
+
+Achou fala estranha, cortada ou texto estourando botão? Abra uma issue com foto da tela e onde aconteceu (colônia/missão/menu) que a correção entra numa próxima versão.
