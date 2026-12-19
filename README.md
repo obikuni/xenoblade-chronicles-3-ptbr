@@ -66,19 +66,19 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 
 | Categoria | Textos | Traduzido |
 |---|---|---|
-| História principal | 13.521 | ~100% |
-| Conversas com NPCs | 5.355 | ~100% |
-| Missões normais (diálogos) | 17.507 | ~100% |
-| Diálogos de missão | 10.424 | ~100% |
-| Outros eventos (heróis, perguntas, campo) | 6.120 | ~100% |
-| Balões de NPC (autotalk) | 2.213 | ~100% |
-| Campo e falas automáticas | 2.671 | ~100% |
-| Batalha: Artes e skills | 3.235 | ~100% |
-| Itens e nomes | 5.875 | ~100% |
-| Menus e sistema | 3.669 | ~100% |
-| Missões: nomes e descrições | 1.695 | ~100% |
-| DLC | 404 | ~100% |
-| **Total** | **72.691** | **~100%** |
+| História principal | 13.521 | 99,9% |
+| Conversas com NPCs | 5.355 | 99,9% |
+| Missões normais (diálogos) | 17.507 | 99,9% |
+| Diálogos de missão | 10.424 | 99,9% |
+| Outros eventos (heróis, perguntas, campo) | 6.120 | 99,9% |
+| Balões de NPC (autotalk) | 2.213 | 99,9% |
+| Campo e falas automáticas | 2.671 | 99,9% |
+| Batalha: Artes e skills | 3.235 | 99,9% |
+| Itens e nomes | 5.875 | 99,9% |
+| Menus e sistema | 3.669 | 99,9% |
+| Missões: nomes e descrições | 1.695 | 99,9% |
+| DLC | 404 | 99,9% |
+| **Total** | **72.691** | **99,9%** |
 
 ## Instalação
 
