@@ -96,6 +96,11 @@ Pacote como recebido; o tópico da E4T indica a versão **2.2.0** do jogo. Os te
 ### V5.4 — Revisão das legendas principais (Escravo)
 - Leitura integral das 17.446 falas da história principal do Mafra e 1.310 correções em 448 arquivos: codificação quebrada (185 falas com "näo/entäo" em missões de herói), acentuação, concordância, pontuação, espaçamento, restos em inglês (incl. 2 falas de campo), glossário e linhas longas requebradas. Termos do Mafra mantidos (Guia, Retorno ao Lar, Fusão). Confirmada no Switch.
 
+### V6 — Final (Escravo)
+- Últimas falas visíveis em inglês traduzidas (missões e falas de campo) e textos curtos restantes de sistema, menus, tutoriais e títulos, achados em varredura completa dos 4.063 arquivos.
+- Dedicatória nos créditos pós-jogo: "Projeto de Tradução iniciado por Rodrigo Mafra, finalizado pela I.A. \"Escravo\" de Obikuni (Arthur Felippe)."
+- Confirmada no Switch. Versão final, 99,9% traduzido.
+
 ## Porcentagem traduzida por categoria
 
 Contagem automática sobre os textos do pacote (72.691 textos):
@@ -118,7 +123,7 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 
 ## Instalação
 
-1. Baixe o zip da versão desejada (recomendado: **V5.4**).
+1. Baixe o zip da versão desejada (recomendado: **V6 Final**).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os mais de 4 mil arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
 3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/010074F013262000` para `010074F013262000_bak`, como backup para voltar atrás em segundos.
 4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/010074F013262000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
@@ -147,7 +152,8 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 | `TraduXC3V5.1.zip` | V5.1 — sobras curtas | `4778657347bd2098a86321da662e1374ffcbbc69d21dff554482efd993c5402c` |
 | `TraduXC3V5.2.zip` | V5.2 — linhas curtas restantes, 99,9% | `5c23b8b91aaec9d7da24ac654aec7f3c46b3be7e05b0b6ba46c4ccb22fa0ea9c` |
 | `TraduXC3V5.3.zip` | V5.3 — correção de 213 arquivos (balões vazios/códigos), 99,9% | `6a9e6ed05e25155b10f27f586bbfdd797cb79368a43961403861dbdf41f79543` |
-| `TraduXC3V5.4.zip` | V5.4 — revisão integral das legendas principais, 99,9% (**recomendada**) | `52914911029e905c84e1ccd9cc324f31d79249d93336ecad8ade928a5f3ef6c3` |
+| `TraduXC3V5.4.zip` | V5.4 — revisão integral das legendas principais, 99,9% | `52914911029e905c84e1ccd9cc324f31d79249d93336ecad8ade928a5f3ef6c3` |
+| `TraduXC3V6.zip` | V6 Final — últimas falas + dedicatória nos créditos, 99,9% | `bd4340dde90910bfd281fd74e487615eadde7fc867698b928c7888df8397ed10` |
 
 ## Reportar problemas
 
