@@ -65,27 +65,27 @@ Pacote como recebido; o tópico da E4T indica a versão **2.2.0** do jogo. Os te
 - Causa: nos arquivos de sistema (`game/`), o jogo busca os textos de um jeito que a reordenação da tabela de strings quebra. Nos diálogos o mesmo método funcionou; nos arquivos `game/`, não.
 - A v3 **não deve ser instalada**. Ela fica registrada aqui e no changelog só para mostrar o processo e o erro.
 
-### V5.2 — Linhas curtas restantes (Escravo)
-- 370 linhas curtas restantes traduzidas, achadas em varredura fina comparando com o pacote original.
-
-### V5.1 — Sobras curtas (Escravo)
-- 225 textos curtos que escapavam das varreduras: falas de campo/baú ("Um contêiner!"), nomes e descrições restantes.
-
-### V5 — Sobras de campo e menus (Escravo)
-- 90 textos restantes: falas automáticas de campo (parte inferior da tela), menus e falas soltas de evento.
-
-### V4 — Autotalk corrigido (Escravo)
-- A remontagem antiga do `autotalk.bdat` (desde a v2) quebrava o disparo dos diálogos automáticos dos NPCs com "!" dourado. Refeito com o método que preserva o arquivo original: balões dourados e normais funcionando e traduzidos, confirmado no Switch.
-- Crédito na tela inicial alterado para "Traduzido pelo Escravo de Obikuni - V4" (o nome do Mafra permanece nos créditos internos como autor da tradução original).
+### v3.1 — Método corrigido (Escravo)
+- Os mesmos 5.512 textos da v3, com prioridade para as **descrições de missões secundárias**, mas com outro método de remontagem: o arquivo original é preservado byte a byte; cada texto traduzido entra **no lugar** do original quando cabe, ou é **acrescentado ao final** da tabela de textos (com o ponteiro atualizado) quando a tradução é maior. Nada é reordenado nem removido.
+- 101 arquivos remontados com esse método.
+- Teste já feito no Switch: o arquivo de missões (`quest.bdat`) isolado passou do carregamento e mostrou **nome e descrição das missões traduzidos corretamente** — exatamente o que a v3 quebrava. O pacote completo está em teste de boot e de artes/classes/itens.
 
 ### v3.2 — Itens, Artes e skills (Escravo)
 - Varredura dos textos curtos que tinham escapado da v3: 10.874 nomes de itens, Artes, skills, classes e sistema revisados, **9.176 traduzidos** (o restante era nome próprio, sigla ou já estava em português).
 - Confirmada no Switch: boot normal e quase tudo traduzido.
 
-### v3.1 — Método corrigido (Escravo)
-- Os mesmos 5.512 textos da v3, com prioridade para as **descrições de missões secundárias**, mas com outro método de remontagem: o arquivo original é preservado byte a byte; cada texto traduzido entra **no lugar** do original quando cabe, ou é **acrescentado ao final** da tabela de textos (com o ponteiro atualizado) quando a tradução é maior. Nada é reordenado nem removido.
-- 101 arquivos remontados com esse método.
-- Teste já feito no Switch: o arquivo de missões (`quest.bdat`) isolado passou do carregamento e mostrou **nome e descrição das missões traduzidos corretamente** — exatamente o que a v3 quebrava. O pacote completo está em teste de boot e de artes/classes/itens.
+### V4 — Autotalk corrigido (Escravo)
+- A remontagem antiga do `autotalk.bdat` (desde a v2) quebrava o disparo dos diálogos automáticos dos NPCs com "!" dourado. Refeito com o método que preserva o arquivo original: balões dourados e normais funcionando e traduzidos, confirmado no Switch.
+- Crédito na tela inicial alterado para "Traduzido pelo Escravo de Obikuni - V4" (o nome do Mafra permanece nos créditos internos como autor da tradução original).
+
+### V5 — Sobras de campo e menus (Escravo)
+- 90 textos restantes: falas automáticas de campo (parte inferior da tela), menus e falas soltas de evento.
+
+### V5.1 — Sobras curtas (Escravo)
+- 225 textos curtos que escapavam das varreduras: falas de campo/baú ("Um contêiner!"), nomes e descrições restantes.
+
+### V5.2 — Linhas curtas restantes (Escravo)
+- 370 linhas curtas restantes traduzidas, achadas em varredura fina comparando com o pacote original.
 
 ## Porcentagem traduzida por categoria
 
