@@ -29,7 +29,7 @@ A versão recomendada é a **V4**, confirmada no Switch com autotalk funcionando
 ## O que cada versão traz
 
 ### Original — Mafra (v3.3.9b)
-Pacote como recebido, feito para a versão **2.2.0** do jogo conforme o tópico da E4T: história principal e menus principais em PT-BR. O que ainda estava em inglês: conversas de NPC, diálogos de missão, balões ambiente dos NPCs, descrições de missão, artes, classes, itens e textos de sistema.
+Pacote como recebido; o tópico da E4T indica a versão **2.2.0** do jogo. Os testes deste fork foram feitos na versão **2.1.1** (base `010074F013262000` v11, patch `010074F013262800` v11, DLCs `...3001`–`...3004`), funcionando normalmente. história principal e menus principais em PT-BR. O que ainda estava em inglês: conversas de NPC, diálogos de missão, balões ambiente dos NPCs, descrições de missão, artes, classes, itens e textos de sistema.
 
 ### v1 — Diálogos de NPC e missões (Escravo)
 - 29.956 falas traduzidas: conversas de NPC (`evt/tlk`, 1.440 arquivos), missões normais (`evt/nq`, 1.158 arquivos) e diálogos de missão (`evt/tq`, 475 arquivos).
