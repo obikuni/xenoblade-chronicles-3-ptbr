@@ -24,7 +24,7 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 ## Créditos
 
 - **Tradução original (v3.3.9b): Rodrigo Mafra** — publicada na Elite dos Quatro Traduções (E4T), link acima. História principal, menus principais, missões de herói e demais textos já traduzidos no pacote original são trabalho dele. Todo o trabalho posterior parte do pacote dele.
-- **Complementos v1 a V5.2: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
+- **Complementos v1 a V5.3: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
 - **Testes e publicação: Arthur (obikuni)** — testou cada versão no próprio Switch e relatou os resultados que guiaram as correções.
 
 ## Estado das versões
@@ -40,9 +40,10 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 | V4 | Confirmada | v3.2 + correção do autotalk (balões dourados e normais funcionando traduzidos) |
 | V5 | Publicada | V4 + 90 textos restantes (falas automáticas de campo, menus e eventos) |
 | V5.1 | Publicada | V5 + 225 textos curtos restantes (falas de baú/campo, nomes e descrições) |
-| V5.2 | **Recomendada** | V5.1 + 370 linhas curtas restantes — 99,9% traduzido |
+| V5.2 | Publicada | V5.1 + 370 linhas curtas restantes — 99,9% traduzido |
+| V5.3 | **Recomendada** | Correção de 213 arquivos de missões/conversas com cabeçalho quebrado (balões vazios/códigos) — confirmada no Switch |
 
-A versão recomendada é a **V5.2**, com 99,9% dos textos traduzidos.
+A versão recomendada é a **V5.3**, com 99,9% dos textos traduzidos.
 
 ## O que cada versão traz
 
@@ -87,6 +88,9 @@ Pacote como recebido; o tópico da E4T indica a versão **2.2.0** do jogo. Os te
 ### V5.2 — Linhas curtas restantes (Escravo)
 - 370 linhas curtas restantes traduzidas, achadas em varredura fina comparando com o pacote original.
 
+### V5.3 — Correção de balões vazios/códigos (Escravo)
+- 213 arquivos de missões secundárias e conversas tinham o cabeçalho da tabela de textos quebrado pela remontagem antiga (balões vazios, número/código nas escolhas, ex.: missão "A Difficult Transition"). Remontados do original preservando os bytes; confirmado no Switch.
+
 ## Porcentagem traduzida por categoria
 
 Contagem automática sobre os textos do pacote (72.691 textos):
@@ -109,7 +113,7 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 
 ## Instalação
 
-1. Baixe o zip da versão desejada (recomendado: **V5.2**).
+1. Baixe o zip da versão desejada (recomendado: **V5.3**).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os mais de 4 mil arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
 3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/010074F013262000` para `010074F013262000_bak`, como backup para voltar atrás em segundos.
 4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/010074F013262000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
@@ -136,7 +140,8 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 | `TraduXC3V4.zip` | V4 — autotalk corrigido | `5eea6cb2a80f802f9d943c5f3c2c0d312db1d1871fd950b5deaba623b64ae4e5` |
 | `TraduXC3V5.zip` | V5 — sobras de campo e menus | `fcc7f289227ce14a0d377978e9496381886882729ced3881bdba91b07278c5f0` |
 | `TraduXC3V5.1.zip` | V5.1 — sobras curtas | `4778657347bd2098a86321da662e1374ffcbbc69d21dff554482efd993c5402c` |
-| `TraduXC3V5.2.zip` | V5.2 — linhas curtas restantes, 99,9% (**recomendada**) | `5c23b8b91aaec9d7da24ac654aec7f3c46b3be7e05b0b6ba46c4ccb22fa0ea9c` |
+| `TraduXC3V5.2.zip` | V5.2 — linhas curtas restantes, 99,9% | `5c23b8b91aaec9d7da24ac654aec7f3c46b3be7e05b0b6ba46c4ccb22fa0ea9c` |
+| `TraduXC3V5.3.zip` | V5.3 — correção de 213 arquivos (balões vazios/códigos), 99,9% (**recomendada**) | `6a9e6ed05e25155b10f27f586bbfdd797cb79368a43961403861dbdf41f79543` |
 
 ## Reportar problemas
 

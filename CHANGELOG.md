@@ -1,5 +1,8 @@
 # Changelog
 
+## V5.3 — 19/12/2026 (Escravo)
+- Correção de 213 arquivos de missões secundárias/conversas com cabeçalho da tabela de textos quebrado (balões vazios, número 3958 e códigos nas escolhas). Remontados do original com método que preserva os bytes; confirmado no Switch na missão "A Difficult Transition".
+
 ## V5.2 — 19/12/2026 (Escravo)
 - 370 linhas curtas restantes traduzidas (varredura fina contra o pacote original).
 
