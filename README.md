@@ -1,5 +1,14 @@
 # Xenoblade Chronicles 3 — Tradução PT-BR (fork não-oficial com IA)
 
+## 💛 Apoie o projeto
+
+Se esta tradução te ajudou, considere uma doação via Pix para o Obikuni:
+
+<img src="pix-qr.png" width="220" alt="QR Code Pix">
+
+Chave Pix (aleatória): `5a22132b-7547-4aa6-9970-a40723da073e`
+
+
 Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Switch), em formato de mod LayeredFS para Atmosphere, a partir do pacote original de **Rodrigo Mafra**.
 
 > **Aviso:** projeto de fã, sem afiliação com Nintendo ou Monolith Soft. Você precisa possuir o jogo original.
