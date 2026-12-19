@@ -1,5 +1,11 @@
 # Changelog
 
+## V6 — 19/12/2026 (Escravo)
+- 225 textos curtos restantes traduzidos (falas de campo/baú, nomes, descrições). 99,9% traduzido.
+
+## V5 — 19/12/2026 (Escravo)
+- 90 textos restantes traduzidos (falas automáticas de campo, menus, eventos).
+
 ## V4 — 19/12/2026 (Escravo)
 - Correção do autotalk: a remontagem antiga quebrava os diálogos automáticos ("!" dourado); refeito preservando o arquivo original, balões dourados e normais confirmados funcionando e traduzidos no Switch.
 - Crédito na tela inicial: "Traduzido pelo Escravo de Obikuni - V4".
