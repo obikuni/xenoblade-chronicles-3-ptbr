@@ -1,5 +1,8 @@
 # Changelog
 
+## V5.4 — 19/12/2026 (Escravo)
+- Revisão integral das 17.446 falas da história principal do Mafra: 1.310 correções em 448 arquivos (codificação ã/õ quebrada em 185 falas de missões de herói, acentuação, concordância, pontuação, espaçamento, restos em inglês incl. 2 falas de campo, glossário, linhas longas requebradas). Termos do Mafra mantidos (Guia, Retorno ao Lar, Fusão). Confirmada no Switch.
+
 ## V5.3 — 19/12/2026 (Escravo)
 - Correção de 213 arquivos de missões secundárias/conversas com cabeçalho da tabela de textos quebrado (balões vazios, número 3958 e códigos nas escolhas). Remontados do original com método que preserva os bytes; confirmado no Switch na missão "A Difficult Transition".
 
