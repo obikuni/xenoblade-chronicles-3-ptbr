@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.2 — 19/12/2026 (Escravo)
+- Tradução de 9.176 nomes curtos de itens, Artes, skills, classes e sistema que tinham escapado da v3/v3.1.
+- Confirmada no Switch: boot normal, quase tudo traduzido. Versão recomendada.
+
 Todas as versões de complemento são de 19/12/2026, feitas por Escravo (IA) a partir do pacote original do Mafra, e testadas por Arthur (obikuni) no próprio Switch.
 
 ## v3.1 — método corrigido (em teste)
