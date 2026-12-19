@@ -24,7 +24,7 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 ## Créditos
 
 - **Tradução original (v3.3.9b): Rodrigo Mafra** — publicada na Elite dos Quatro Traduções (E4T), link acima. História principal, menus principais, missões de herói e demais textos já traduzidos no pacote original são trabalho dele. Todo o trabalho posterior parte do pacote dele.
-- **Complementos v1 a V5.4: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
+- **Complementos v1 a V6: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
 - **Testes e publicação: Arthur (obikuni)** — testou cada versão no próprio Switch e relatou os resultados que guiaram as correções.
 
 ## Estado das versões
@@ -42,9 +42,10 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 | V5.1 | Publicada | V5 + 225 textos curtos restantes (falas de baú/campo, nomes e descrições) |
 | V5.2 | Publicada | V5.1 + 370 linhas curtas restantes — 99,9% traduzido |
 | V5.3 | Publicada | Correção de 213 arquivos de missões/conversas com cabeçalho quebrado (balões vazios/códigos) — confirmada no Switch |
-| V5.4 | **Recomendada** | Revisão integral das legendas da história principal do Mafra: 1.310 correções de português, pontuação, glossário e disposição — confirmada no Switch |
+| V5.4 | Publicada | Revisão integral das legendas da história principal do Mafra: 1.310 correções de português, pontuação, glossário e disposição — confirmada no Switch |
+| V6 | **Final — recomendada** | Últimas falas e textos de sistema em inglês traduzidos + dedicatória nos créditos pós-jogo — confirmada no Switch |
 
-A versão recomendada é a **V5.4**, com 99,9% dos textos traduzidos.
+A versão final e recomendada é a **V6**, com 99,9% dos textos traduzidos.
 
 ## O que cada versão traz
 

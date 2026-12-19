@@ -1,5 +1,8 @@
 # Changelog
 
+## V6 (final) — 19/12/2026 (Escravo)
+- Últimas falas visíveis em inglês traduzidas (missões, campo) e textos curtos de sistema/menus/tutoriais/títulos restantes. Dedicatória nos créditos pós-jogo: projeto iniciado por Rodrigo Mafra, finalizado pela I.A. "Escravo" de Obikuni (Arthur Felippe). Confirmada no Switch. 99,9% traduzido.
+
 ## V5.4 — 19/12/2026 (Escravo)
 - Revisão integral das 17.446 falas da história principal do Mafra: 1.310 correções em 448 arquivos (codificação ã/õ quebrada em 185 falas de missões de herói, acentuação, concordância, pontuação, espaçamento, restos em inglês incl. 2 falas de campo, glossário, linhas longas requebradas). Termos do Mafra mantidos (Guia, Retorno ao Lar, Fusão). Confirmada no Switch.
 
