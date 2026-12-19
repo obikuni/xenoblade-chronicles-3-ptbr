@@ -1,5 +1,8 @@
 # Changelog
 
+## V7 — 19/12/2026 (Escravo)
+- 370 linhas curtas restantes traduzidas (varredura fina contra o pacote original).
+
 ## V6 — 19/12/2026 (Escravo)
 - 225 textos curtos restantes traduzidos (falas de campo/baú, nomes, descrições). 99,9% traduzido.
 
