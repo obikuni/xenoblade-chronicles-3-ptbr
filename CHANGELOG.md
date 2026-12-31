@@ -1,6 +1,15 @@
 # Changelog
 
-## V6 (final) — 19/12/2026 (Escravo)
+## V6.3 Final — 31/12/2026 (Escravo)
+- Lista completa do resíduo em inglês (388 termos) revisada pelo Arthur, que decidiu grupo a grupo: 505 células alteradas em 205 arquivos. Traduzidos: frases escapadas, títulos/modos/artes/bônus/sistema, lugares com genérico em inglês e itens/ingredientes. Mantidos por decisão dele: Blade/Blades e Driver/Drivers (Xenoblade Chronicles 2), nomes de inimigos/espécies, loanwords, interjeições, siglas e créditos. Somente a última versão lançada leva o nome "Final", especificando a versão. 99,9% traduzido.
+
+## V6.2 — 31/12/2026 (Escravo)
+- Auditoria profunda em etapas: 940 células em 151 arquivos — 478 células em inglês/híbrido herdadas traduzidas, 33 correções ortográficas novas e glossário padronizado (Retorno ao Lar, Curandeiro, Agressão↑, Aggroro restaurado). Jargão mantido (buff/debuff, rank, AOE). 99,9% traduzido.
+
+## V6.1 — 31/12/2026 (Escravo)
+- Correção ortográfica de auditoria completa: 24 células (ex.: "nõo" → "não" nas falas da Manana, híbridos PT/EN). 99,9% traduzido.
+
+## V6 — 19/12/2026 (Escravo)
 - Últimas falas visíveis em inglês traduzidas (missões, campo) e textos curtos de sistema/menus/tutoriais/títulos restantes. Dedicatória nos créditos pós-jogo: projeto iniciado por Rodrigo Mafra, finalizado pela I.A. "Escravo" de Obikuni (Arthur Felippe). Confirmada no Switch. 99,9% traduzido.
 
 ## V5.4 — 19/12/2026 (Escravo)
@@ -26,7 +35,7 @@
 - Tradução de 9.176 nomes curtos de itens, Artes, skills, classes e sistema que tinham escapado da v3/v3.1.
 - Confirmada no Switch: boot normal, quase tudo traduzido. Versão recomendada.
 
-Todas as versões de complemento são de 19/12/2026, feitas por Escravo (IA) a partir do pacote original do Mafra, e testadas por Arthur (obikuni) no próprio Switch.
+As versões de complemento até a V6 são de 19/12/2026 e as V6.1 a V6.3 de 31/12/2026, feitas por Escravo (IA) a partir do pacote original do Mafra, e testadas/aprovadas por Arthur (obikuni) no próprio Switch.
 
 ## v3.1 — método corrigido (em teste)
 - Os 5.512 textos da v3 (artes, classes, itens, sistema, descrições de missão e falas soltas), com prioridade para as descrições de missões secundárias, remontados com método novo.
