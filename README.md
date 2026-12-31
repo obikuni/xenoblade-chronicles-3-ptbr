@@ -24,7 +24,7 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 ## Créditos
 
 - **Tradução original (v3.3.9b): Rodrigo Mafra** — publicada na Elite dos Quatro Traduções (E4T), link acima. História principal, menus principais, missões de herói e demais textos já traduzidos no pacote original são trabalho dele. Todo o trabalho posterior parte do pacote dele.
-- **Complementos v1 a V6.3: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
+- **Complementos v1 a V6.4: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
 - **Testes e publicação: Arthur (obikuni)** — testou cada versão no próprio Switch e relatou os resultados que guiaram as correções.
 
 ## Estado das versões
@@ -46,9 +46,10 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 | V6 | Publicada | Últimas falas e textos de sistema em inglês traduzidos + dedicatória nos créditos pós-jogo — confirmada no Switch |
 | V6.1 | Publicada | Correção ortográfica de auditoria completa (ex.: "nõo" → "não" nas falas da Manana): 24 células corrigidas |
 | V6.2 | Publicada | Auditoria profunda: 940 células — inglês residual/híbrido traduzido e glossário padronizado (Retorno ao Lar, Curandeiro, Agressão↑) |
-| V6.3 | **Final — recomendada** | Resíduo em inglês traduzido por decisão do Arthur: 505 células (frases escapadas, títulos/artes, lugares e itens); Blade/Drivers mantidos pelo Xenoblade Chronicles 2, nomes de inimigos/espécies e loanwords originais |
+| V6.3 | Publicada | Resíduo em inglês traduzido por decisão do Arthur: 505 células (frases escapadas, títulos/artes, lugares e itens); Blade/Drivers mantidos pelo Xenoblade Chronicles 2, nomes de inimigos/espécies e loanwords originais |
+| V6.4 | **Final — recomendada** | Últimas 136 células de inglês residual não decidido corrigidas (frases, títulos, lugares, itens, sistema); medição célula a célula: 100% concluído contando o inglês mantido por decisão, 99,02% estritamente em português |
 
-A versão final e recomendada é a **V6.3 Final**, com 99,9% dos textos traduzidos. Somente a última versão lançada leva o nome "Final", sempre especificando a versão.
+A versão final e recomendada é a **V6.4 Final**. Somente a última versão lançada leva o nome "Final", sempre especificando a versão. Porcentagem medida célula a célula sobre os textos visíveis ao jogador: **100% concluído** contando o inglês mantido por decisão do Arthur (Blade/Drivers, nomes de inimigos/espécies, loanwords, interjeições e siglas) e **99,02% estritamente em português** — ver a tabela por categoria abaixo.
 
 ## O que cada versão traz
 
@@ -111,34 +112,44 @@ Pacote como recebido; o tópico da E4T indica a versão **2.2.0** do jogo. Os te
 - Análise meticulosa em etapas (inglês residual célula a célula incluindo híbridos, comparação com o pacote original, categorias mal cobertas, ortografia mais profunda, consistência de glossário, integridade): 940 células alteradas em 151 arquivos.
 - 478 células em inglês/híbrido herdadas traduzidas (objetivos de quest, tutoriais/prompts, rótulos de lugar/NPC/loja, descrições de acessório como a da Pena de Prata, falas inteiras em inglês), 33 correções ortográficas novas e glossário padronizado para a forma portuguesa majoritária/do Mafra: Retorno ao Lar, Curandeiro, Sete da Sorte, Origem, Libertadores, Números Perdidos, Fusão, Comerciantepon e Agressão↑; nome do Nopon Aggroro restaurado. Jargão mantido em inglês (buff/debuff, rank, AOE).
 
-### V6.3 — Final (Escravo)
+### V6.3 — Resíduo em inglês por decisão (Escravo)
 - Lista completa de tudo que ainda sobrava em inglês (388 termos) revisada item a item pelo Arthur, que decidiu grupo a grupo: 505 células alteradas em 205 arquivos.
 - Traduzidos: frases que tinham escapado, títulos/modos/artes/bônus/termos de sistema (Futuro Redimido, Passe de Expansão, Ataque ao Tempo, Homecomers → Retornados ao Lar, Dame Alex → Dama Alex), lugares com genérico em inglês (Recife Flutuante, Deserto Dannagh, Mar de Erythia) e itens/ingredientes (Cogumelo Sábio, Cebola Recheada, Blade Infinita).
-- Mantidos em inglês por decisão do Arthur: **Blade/Blades e Driver/Drivers** (lembram Xenoblade Chronicles 2), nomes de inimigos e espécies, loanwords/jargão, interjeições, siglas e créditos. 99,9% traduzido.
+- Mantidos em inglês por decisão do Arthur: **Blade/Blades e Driver/Drivers** (lembram Xenoblade Chronicles 2), nomes de inimigos e espécies, loanwords/jargão, interjeições, siglas e créditos.
+
+### V6.4 — Final (Escravo)
+- Medição correta da porcentagem traduzida, refeita do zero célula a célula sobre os textos visíveis ao jogador (71.112 células medidas; direção de voz, placeholders e células vazias fora da conta), achou 136 células de inglês residual que nenhuma auditoria anterior tinha listado — frases inteiras ("Riku cannot."), títulos ("Colônia 9 Food Issues"), lugares, itens e rótulos de sistema.
+- As 136 células foram corrigidas seguindo as decisões já tomadas: traduzidos frases/títulos/lugares/itens/sistema (usando as formas em português que já existiam no jogo); mantidos Blade/Blades e Driver/Drivers, nomes de inimigos/espécies, loanwords/jargão, interjeições, siglas e nomes próprios.
+- Resultado medido: **100% concluído** na visão que conta o inglês mantido por decisão como concluído, e **99,02% estritamente em português** na visão que só conta português. Os dois números são declarados na tabela abaixo.
 
 ## Porcentagem traduzida por categoria
 
-Contagem automática sobre os textos do pacote (72.691 textos):
+Medição célula a célula sobre a V6.4 Final: 71.176 textos visíveis ao jogador, dos quais 64 são placeholders não exibidos (DUMMY/japonês), restando **71.112 textos medidos**. Cada texto foi classificado em: **(a)** em português; **(b)** inglês mantido por decisão do Arthur (Blade/Drivers, nomes de inimigos/espécies, loanwords/jargão, interjeições, siglas e nomes próprios); **(c)** inglês residual não decidido; **(d)** neutro/sem idioma (símbolos e nomes inventados sem componente inglês). Na V6.4, **(c) = 0**: não sobrou inglês residual.
 
-| Categoria | Textos | Traduzido |
-|---|---|---|
-| História principal | 13.521 | 99,9% |
-| Conversas com NPCs | 5.355 | 99,9% |
-| Missões normais (diálogos) | 17.507 | 99,9% |
-| Diálogos de missão | 10.424 | 99,9% |
-| Outros eventos (heróis, perguntas, campo) | 6.120 | 99,9% |
-| Balões de NPC (autotalk) | 2.213 | 99,9% |
-| Campo e falas automáticas | 2.671 | 99,9% |
-| Batalha: Artes e skills | 3.235 | 99,9% |
-| Itens e nomes | 5.875 | 99,9% |
-| Menus e sistema | 3.669 | 99,9% |
-| Missões: nomes e descrições | 1.695 | 99,9% |
-| DLC | 404 | 99,9% |
-| **Total** | **72.691** | **99,9%** |
+A porcentagem é declarada pelos **dois pontos de vista**:
+
+- **Visão decisão — 100% concluído:** conta (a)+(b) sobre (a)+(b)+(c). O inglês que resta é só o que o Arthur decidiu manter.
+- **Visão estrita — 99,02% em português:** conta só (a) sobre (a)+(b)+(c). Os 0,98% restantes são as 686 células mantidas em inglês por decisão.
+
+| Categoria | Textos visíveis | (a) PT | (b) Mantido por decisão | (c) Resíduo | (d) Neutro | Estrita (só PT) | Decisão (concluído) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| História principal | 11.739 | 11.349 | 207 | 0 | 183 | 98,21% | 100% |
+| Conversas com NPCs | 5.405 | 5.334 | 16 | 0 | 55 | 99,70% | 100% |
+| Missões normais (diálogos) | 17.729 | 17.249 | 115 | 0 | 323 | 99,34% | 100% |
+| Diálogos de missão | 10.478 | 10.173 | 79 | 0 | 226 | 99,23% | 100% |
+| Outros eventos (heróis, perguntas, campo) | 5.957 | 5.821 | 55 | 0 | 81 | 99,06% | 100% |
+| Balões de NPC (autotalk) | 2.213 | 2.211 | 0 | 0 | 2 | 100% | 100% |
+| Campo e falas automáticas | 2.678 | 2.648 | 16 | 0 | 14 | 99,40% | 100% |
+| Batalha: Artes e skills | 3.237 | 3.212 | 21 | 0 | 3 | 99,35% | 100% |
+| Itens e nomes | 5.892 | 5.513 | 118 | 0 | 260 | 97,90% | 100% |
+| Menus e sistema | 3.748 | 3.569 | 53 | 0 | 106 | 98,54% | 100% |
+| Missões: nomes e descrições | 1.695 | 1.688 | 3 | 0 | 4 | 99,82% | 100% |
+| DLC | 405 | 402 | 3 | 0 | 0 | 99,26% | 100% |
+| **Total** | **71.176** | **69.169** | **686** | **0** | **1.257** | **99,02%** | **100%** |
 
 ## Instalação
 
-1. Baixe o zip da versão desejada (recomendado: **V6.3 Final**).
+1. Baixe o zip da versão desejada (recomendado: **V6.4 Final**).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os mais de 4 mil arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
 3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/010074F013262000` para `010074F013262000_bak`, como backup para voltar atrás em segundos.
 4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/010074F013262000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
@@ -171,7 +182,8 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 | `TraduXC3V6.zip` | V6 — últimas falas + dedicatória nos créditos, 99,9% | `bd4340dde90910bfd281fd74e487615eadde7fc867698b928c7888df8397ed10` |
 | `TraduXC3V6.1.zip` | V6.1 — correção ortográfica (24 células), 99,9% | `6a5c6d30167e009fd9c7341d50a00d4cfaf5e69d7ba0253c8ac28bc4a4ec486a` |
 | `TraduXC3V6.2.zip` | V6.2 — auditoria profunda (940 células), 99,9% | `9fa502248c8938622115c35fd3b06cbce05a68b02ce3ee17343d4c99042cf007` |
-| `TraduXC3V6.3.zip` | V6.3 Final — resíduo em inglês traduzido (505 células), 99,9% | `e2fb2fe87ddc38fb5fea52173dd04257abf9cc2979b4462312e518707efd6d0c` |
+| `TraduXC3V6.3.zip` | V6.3 — resíduo em inglês traduzido (505 células) | `e2fb2fe87ddc38fb5fea52173dd04257abf9cc2979b4462312e518707efd6d0c` |
+| `TraduXC3V6.4.zip` | V6.4 Final — últimas 136 células de resíduo corrigidas; 100% concluído (decisão) / 99,02% estritamente em PT | `b2a21f2197a2aacebc0f93c98180d2abfb55636eb4720b4d1399de1f984dcd3c` |
 
 ## Reportar problemas
 

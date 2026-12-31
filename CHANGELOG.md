@@ -1,6 +1,9 @@
 # Changelog
 
-## V6.3 Final — 31/12/2026 (Escravo)
+## V6.4 Final — 31/12/2026 (Escravo)
+- Medição correta da porcentagem traduzida, refeita do zero célula a célula sobre os textos visíveis ao jogador (71.112 textos medidos), achou 136 células de inglês residual que nenhuma auditoria anterior tinha listado; as 136 foram corrigidas seguindo as decisões do Arthur (traduzidos frases, títulos, lugares, itens e rótulos de sistema; mantidos Blade/Blades e Driver/Drivers, nomes de inimigos/espécies, loanwords, interjeições, siglas e nomes próprios). Porcentagem declarada pelos dois pontos de vista: 100% concluído contando o inglês mantido por decisão e 99,02% estritamente em português. Somente a última versão lançada leva o nome "Final", especificando a versão.
+
+## V6.3 — 31/12/2026 (Escravo)
 - Lista completa do resíduo em inglês (388 termos) revisada pelo Arthur, que decidiu grupo a grupo: 505 células alteradas em 205 arquivos. Traduzidos: frases escapadas, títulos/modos/artes/bônus/sistema, lugares com genérico em inglês e itens/ingredientes. Mantidos por decisão dele: Blade/Blades e Driver/Drivers (Xenoblade Chronicles 2), nomes de inimigos/espécies, loanwords, interjeições, siglas e créditos. Somente a última versão lançada leva o nome "Final", especificando a versão. 99,9% traduzido.
 
 ## V6.2 — 31/12/2026 (Escravo)
@@ -35,7 +38,7 @@
 - Tradução de 9.176 nomes curtos de itens, Artes, skills, classes e sistema que tinham escapado da v3/v3.1.
 - Confirmada no Switch: boot normal, quase tudo traduzido. Versão recomendada.
 
-As versões de complemento até a V6 são de 19/12/2026 e as V6.1 a V6.3 de 31/12/2026, feitas por Escravo (IA) a partir do pacote original do Mafra, e testadas/aprovadas por Arthur (obikuni) no próprio Switch.
+As versões de complemento até a V6 são de 19/12/2026 e as V6.1 a V6.4 de 31/12/2026, feitas por Escravo (IA) a partir do pacote original do Mafra, e testadas/aprovadas por Arthur (obikuni) no próprio Switch.
 
 ## v3.1 — método corrigido (em teste)
 - Os 5.512 textos da v3 (artes, classes, itens, sistema, descrições de missão e falas soltas), com prioridade para as descrições de missões secundárias, remontados com método novo.
