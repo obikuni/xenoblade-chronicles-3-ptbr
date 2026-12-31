@@ -24,7 +24,7 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 ## Créditos
 
 - **Tradução original (v3.3.9b): Rodrigo Mafra** — publicada na Elite dos Quatro Traduções (E4T), link acima. História principal, menus principais, missões de herói e demais textos já traduzidos no pacote original são trabalho dele. Todo o trabalho posterior parte do pacote dele.
-- **Complementos v1 a V6: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
+- **Complementos v1 a V6.3: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
 - **Testes e publicação: Arthur (obikuni)** — testou cada versão no próprio Switch e relatou os resultados que guiaram as correções.
 
 ## Estado das versões
@@ -43,9 +43,12 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 | V5.2 | Publicada | V5.1 + 370 linhas curtas restantes — 99,9% traduzido |
 | V5.3 | Publicada | Correção de 213 arquivos de missões/conversas com cabeçalho quebrado (balões vazios/códigos) — confirmada no Switch |
 | V5.4 | Publicada | Revisão integral das legendas da história principal do Mafra: 1.310 correções de português, pontuação, glossário e disposição — confirmada no Switch |
-| V6 | **Final — recomendada** | Últimas falas e textos de sistema em inglês traduzidos + dedicatória nos créditos pós-jogo — confirmada no Switch |
+| V6 | Publicada | Últimas falas e textos de sistema em inglês traduzidos + dedicatória nos créditos pós-jogo — confirmada no Switch |
+| V6.1 | Publicada | Correção ortográfica de auditoria completa (ex.: "nõo" → "não" nas falas da Manana): 24 células corrigidas |
+| V6.2 | Publicada | Auditoria profunda: 940 células — inglês residual/híbrido traduzido e glossário padronizado (Retorno ao Lar, Curandeiro, Agressão↑) |
+| V6.3 | **Final — recomendada** | Resíduo em inglês traduzido por decisão do Arthur: 505 células (frases escapadas, títulos/artes, lugares e itens); Blade/Drivers mantidos pelo Xenoblade Chronicles 2, nomes de inimigos/espécies e loanwords originais |
 
-A versão final e recomendada é a **V6**, com 99,9% dos textos traduzidos.
+A versão final e recomendada é a **V6.3 Final**, com 99,9% dos textos traduzidos. Somente a última versão lançada leva o nome "Final", sempre especificando a versão.
 
 ## O que cada versão traz
 
@@ -96,10 +99,22 @@ Pacote como recebido; o tópico da E4T indica a versão **2.2.0** do jogo. Os te
 ### V5.4 — Revisão das legendas principais (Escravo)
 - Leitura integral das 17.446 falas da história principal do Mafra e 1.310 correções em 448 arquivos: codificação quebrada (185 falas com "näo/entäo" em missões de herói), acentuação, concordância, pontuação, espaçamento, restos em inglês (incl. 2 falas de campo), glossário e linhas longas requebradas. Termos do Mafra mantidos (Guia, Retorno ao Lar, Fusão). Confirmada no Switch.
 
-### V6 — Final (Escravo)
+### V6 — Últimas falas e dedicatória (Escravo)
 - Últimas falas visíveis em inglês traduzidas (missões e falas de campo) e textos curtos restantes de sistema, menus, tutoriais e títulos, achados em varredura completa dos 4.063 arquivos.
 - Dedicatória nos créditos pós-jogo: "Projeto de Tradução iniciado por Rodrigo Mafra, finalizado pela I.A. \"Escravo\" de Obikuni (Arthur Felippe)."
-- Confirmada no Switch. Versão final, 99,9% traduzido.
+- Confirmada no Switch. 99,9% traduzido.
+
+### V6.1 — Correção ortográfica (Escravo)
+- Auditoria ortográfica completa dos 4.063 arquivos após o Arthur achar "nõo" (em vez de "não") em falas da Manana no capítulo 5: 24 células corrigidas — grafia (nõo→não, intensão→intenção, connflitos→conflitos etc.) e híbridos PT/EN ("Agressãoed↑", "Become Ouroboros by Fusãoing", "Açocrushing Rhinon Fang").
+
+### V6.2 — Auditoria profunda (Escravo)
+- Análise meticulosa em etapas (inglês residual célula a célula incluindo híbridos, comparação com o pacote original, categorias mal cobertas, ortografia mais profunda, consistência de glossário, integridade): 940 células alteradas em 151 arquivos.
+- 478 células em inglês/híbrido herdadas traduzidas (objetivos de quest, tutoriais/prompts, rótulos de lugar/NPC/loja, descrições de acessório como a da Pena de Prata, falas inteiras em inglês), 33 correções ortográficas novas e glossário padronizado para a forma portuguesa majoritária/do Mafra: Retorno ao Lar, Curandeiro, Sete da Sorte, Origem, Libertadores, Números Perdidos, Fusão, Comerciantepon e Agressão↑; nome do Nopon Aggroro restaurado. Jargão mantido em inglês (buff/debuff, rank, AOE).
+
+### V6.3 — Final (Escravo)
+- Lista completa de tudo que ainda sobrava em inglês (388 termos) revisada item a item pelo Arthur, que decidiu grupo a grupo: 505 células alteradas em 205 arquivos.
+- Traduzidos: frases que tinham escapado, títulos/modos/artes/bônus/termos de sistema (Futuro Redimido, Passe de Expansão, Ataque ao Tempo, Homecomers → Retornados ao Lar, Dame Alex → Dama Alex), lugares com genérico em inglês (Recife Flutuante, Deserto Dannagh, Mar de Erythia) e itens/ingredientes (Cogumelo Sábio, Cebola Recheada, Blade Infinita).
+- Mantidos em inglês por decisão do Arthur: **Blade/Blades e Driver/Drivers** (lembram Xenoblade Chronicles 2), nomes de inimigos e espécies, loanwords/jargão, interjeições, siglas e créditos. 99,9% traduzido.
 
 ## Porcentagem traduzida por categoria
 
@@ -123,7 +138,7 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 
 ## Instalação
 
-1. Baixe o zip da versão desejada (recomendado: **V6 Final**).
+1. Baixe o zip da versão desejada (recomendado: **V6.3 Final**).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os mais de 4 mil arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
 3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/010074F013262000` para `010074F013262000_bak`, como backup para voltar atrás em segundos.
 4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/010074F013262000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
@@ -134,7 +149,7 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 - Title ID: `010074F013262000`
 - Formato: Atmosphere LayeredFS + plugin Skyline (`libxc3_file_loader.nro`, já incluso no pacote).
 - Os `.bdat` são tabelas binárias da Monolith Soft: linhas com ID, colunas tipadas e textos UTF-8 com códigos de controle (ex.: `[ML:undisp]`) e quebras de linha pensadas para a caixa de diálogo. Não são editáveis como texto puro.
-- Glossário consistente com a tradução original: Colônia, Cidade, Rainha, Cônsul, Relógio de Chamas, éter, Classe, Herói, Afinidade, Artes; mantidos Homecoming, off-seer, Blade, Ferronis, Levnis, Ouroboros, Moebius, Keves, Agnus, Nopon, Iris, Chain Attack e Interlink.
+- Glossário consistente com a tradução original: Colônia, Cidade, Rainha, Cônsul, Relógio de Chamas, éter, Classe, Herói, Afinidade, Artes, Guia, Retorno ao Lar, Fusão e Ataque Combinado; mantidos Blade, Drivers, Ferronis, Levnis, Ouroboros, Moebius, Keves, Agnus, Nopon e Iris.
 - Diferença de método entre versões: v1/v2/v3 remontam a tabela de textos do zero (funciona nos diálogos, quebra nos arquivos `game/`); v3.1 preserva o arquivo original e só substitui/acrescenta textos.
 
 ## Arquivos e SHA-256
@@ -153,7 +168,10 @@ Contagem automática sobre os textos do pacote (72.691 textos):
 | `TraduXC3V5.2.zip` | V5.2 — linhas curtas restantes, 99,9% | `5c23b8b91aaec9d7da24ac654aec7f3c46b3be7e05b0b6ba46c4ccb22fa0ea9c` |
 | `TraduXC3V5.3.zip` | V5.3 — correção de 213 arquivos (balões vazios/códigos), 99,9% | `6a9e6ed05e25155b10f27f586bbfdd797cb79368a43961403861dbdf41f79543` |
 | `TraduXC3V5.4.zip` | V5.4 — revisão integral das legendas principais, 99,9% | `52914911029e905c84e1ccd9cc324f31d79249d93336ecad8ade928a5f3ef6c3` |
-| `TraduXC3V6.zip` | V6 Final — últimas falas + dedicatória nos créditos, 99,9% | `bd4340dde90910bfd281fd74e487615eadde7fc867698b928c7888df8397ed10` |
+| `TraduXC3V6.zip` | V6 — últimas falas + dedicatória nos créditos, 99,9% | `bd4340dde90910bfd281fd74e487615eadde7fc867698b928c7888df8397ed10` |
+| `TraduXC3V6.1.zip` | V6.1 — correção ortográfica (24 células), 99,9% | `6a5c6d30167e009fd9c7341d50a00d4cfaf5e69d7ba0253c8ac28bc4a4ec486a` |
+| `TraduXC3V6.2.zip` | V6.2 — auditoria profunda (940 células), 99,9% | `9fa502248c8938622115c35fd3b06cbce05a68b02ce3ee17343d4c99042cf007` |
+| `TraduXC3V6.3.zip` | V6.3 Final — resíduo em inglês traduzido (505 células), 99,9% | `e2fb2fe87ddc38fb5fea52173dd04257abf9cc2979b4462312e518707efd6d0c` |
 
 ## Reportar problemas
 
