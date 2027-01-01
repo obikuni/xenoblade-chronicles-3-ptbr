@@ -147,6 +147,25 @@ A porcentagem é declarada pelos **dois pontos de vista**:
 | DLC | 405 | 402 | 3 | 0 | 0 | 99,26% | 100% |
 | **Total** | **71.176** | **69.169** | **686** | **0** | **1.257** | **99,02%** | **100%** |
 
+## Prints
+
+| | |
+|---|---|
+| ![Print 1](screenshots/print-01.jpg) | ![Print 2](screenshots/print-02.jpg) |
+| ![Print 3](screenshots/print-03.jpg) | ![Print 4](screenshots/print-04.jpg) |
+| ![Print 5](screenshots/print-05.jpg) | ![Print 6](screenshots/print-06.jpg) |
+| ![Print 7](screenshots/print-07.jpg) | ![Print 8](screenshots/print-08.jpg) |
+| ![Print 9](screenshots/print-09.jpg) | ![Print 10](screenshots/print-10.jpg) |
+| ![Print 11](screenshots/print-11.jpg) | ![Print 12](screenshots/print-12.jpg) |
+| ![Print 13](screenshots/print-13.jpg) | ![Print 14](screenshots/print-14.jpg) |
+| ![Print 15](screenshots/print-15.jpg) | ![Print 16](screenshots/print-16.jpg) |
+| ![Print 17](screenshots/print-17.jpg) | ![Print 18](screenshots/print-18.jpg) |
+| ![Print 19](screenshots/print-19.jpg) | ![Print 20](screenshots/print-20.jpg) |
+| ![Print 21](screenshots/print-21.jpg) | ![Print 22](screenshots/print-22.jpg) |
+| ![Print 23](screenshots/print-23.jpg) | ![Print 24](screenshots/print-24.jpg) |
+| ![Print 25](screenshots/print-25.jpg) | ![Print 26](screenshots/print-26.jpg) |
+| ![Print 27](screenshots/print-27.jpg) | ![Print 28](screenshots/print-28.jpg) |
+
 ## Instalação
 
 1. Baixe o zip da versão desejada (recomendado: **V6.4 Final**).
