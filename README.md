@@ -165,6 +165,10 @@ A porcentagem é declarada pelos **dois pontos de vista**:
 | ![Print 23](screenshots/print-23.jpg) | ![Print 24](screenshots/print-24.jpg) |
 | ![Print 25](screenshots/print-25.jpg) | ![Print 26](screenshots/print-26.jpg) |
 | ![Print 27](screenshots/print-27.jpg) | ![Print 28](screenshots/print-28.jpg) |
+| ![Print 29](screenshots/print-29.jpg) | ![Print 30](screenshots/print-30.jpg) |
+| ![Print 31](screenshots/print-31.jpg) | ![Print 32](screenshots/print-32.jpg) |
+| ![Print 33](screenshots/print-33.jpg) | ![Print 34](screenshots/print-34.jpg) |
+| ![Print 35](screenshots/print-35.jpg) | ![Print 36](screenshots/print-36.jpg) |
 
 ## Instalação
 
