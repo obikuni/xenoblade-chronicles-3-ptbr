@@ -24,7 +24,7 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 ## Créditos
 
 - **Tradução original (v3.3.9b): Rodrigo Mafra** — publicada na Elite dos Quatro Traduções (E4T), link acima. História principal, menus principais, missões de herói e demais textos já traduzidos no pacote original são trabalho dele. Todo o trabalho posterior parte do pacote dele.
-- **Complementos v1 a V6.4: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
+- **Complementos v1 a V6.5: Escravo** (agente de IA pessoal de Arthur Felippe Marin da Silva, o "Mestre") — tradução dos textos restantes, remontagem e validação dos arquivos `.bdat`, e correção do método que quebrou a v3.
 - **Testes e publicação: Arthur (obikuni)** — testou cada versão no próprio Switch e relatou os resultados que guiaram as correções.
 
 ## Estado das versões
@@ -47,9 +47,10 @@ Tradução para português brasileiro de **Xenoblade Chronicles 3** (Nintendo Sw
 | V6.1 | Publicada | Correção ortográfica de auditoria completa (ex.: "nõo" → "não" nas falas da Manana): 24 células corrigidas |
 | V6.2 | Publicada | Auditoria profunda: 940 células — inglês residual/híbrido traduzido e glossário padronizado (Retorno ao Lar, Curandeiro, Agressão↑) |
 | V6.3 | Publicada | Resíduo em inglês traduzido por decisão do Arthur: 505 células (frases escapadas, títulos/artes, lugares e itens); Blade/Drivers mantidos pelo Xenoblade Chronicles 2, nomes de inimigos/espécies e loanwords originais |
-| V6.4 | **Final — recomendada** | Últimas 136 células de inglês residual não decidido corrigidas (frases, títulos, lugares, itens, sistema); medição célula a célula: 100% concluído contando o inglês mantido por decisão, 99,02% estritamente em português |
+| V6.4 | Publicada | Últimas 136 células de inglês residual não decidido corrigidas (frases, títulos, lugares, itens, sistema); medição célula a célula do pacote então existente: 100% concluído contando o inglês mantido por decisão, 99,02% estritamente em português |
+| V6.5 | **Final — recomendada** | 57 arquivos de DLC que nunca estiveram no pacote traduzidos (814 falas: Ino, Masha e desafios), revisão de fidelidade e de caixa de texto; cobertura provada nome a nome contra base + update 2.2.1 + DLC 1–4: 100% concluído (decisão), 99,03% estritamente em português |
 
-A versão final e recomendada é a **V6.4 Final**. Somente a última versão lançada leva o nome "Final", sempre especificando a versão. Porcentagem medida célula a célula sobre os textos visíveis ao jogador: **100% concluído** contando o inglês mantido por decisão do Arthur (Blade/Drivers, nomes de inimigos/espécies, loanwords, interjeições e siglas) e **99,02% estritamente em português** — ver a tabela por categoria abaixo.
+A versão final e recomendada é a **V6.5 Final**. Somente a última versão lançada leva o nome "Final", sempre especificando a versão. Porcentagem medida célula a célula sobre os textos visíveis ao jogador: **100% concluído** contando o inglês mantido por decisão do Arthur (Blade/Drivers, nomes de inimigos/espécies, loanwords, interjeições e siglas) e **99,03% estritamente em português** — ver a tabela por categoria abaixo.
 
 ## O que cada versão traz
 
@@ -117,19 +118,26 @@ Pacote como recebido; o tópico da E4T indica a versão **2.2.0** do jogo. Os te
 - Traduzidos: frases que tinham escapado, títulos/modos/artes/bônus/termos de sistema (Futuro Redimido, Passe de Expansão, Ataque ao Tempo, Homecomers → Retornados ao Lar, Dame Alex → Dama Alex), lugares com genérico em inglês (Recife Flutuante, Deserto Dannagh, Mar de Erythia) e itens/ingredientes (Cogumelo Sábio, Cebola Recheada, Blade Infinita).
 - Mantidos em inglês por decisão do Arthur: **Blade/Blades e Driver/Drivers** (lembram Xenoblade Chronicles 2), nomes de inimigos e espécies, loanwords/jargão, interjeições, siglas e créditos.
 
-### V6.4 — Final (Escravo)
+### V6.4 — Últimas células do pacote (Escravo)
 - Medição correta da porcentagem traduzida, refeita do zero célula a célula sobre os textos visíveis ao jogador (71.112 células medidas; direção de voz, placeholders e células vazias fora da conta), achou 136 células de inglês residual que nenhuma auditoria anterior tinha listado — frases inteiras ("Riku cannot."), títulos ("Colônia 9 Food Issues"), lugares, itens e rótulos de sistema.
 - As 136 células foram corrigidas seguindo as decisões já tomadas: traduzidos frases/títulos/lugares/itens/sistema (usando as formas em português que já existiam no jogo); mantidos Blade/Blades e Driver/Drivers, nomes de inimigos/espécies, loanwords/jargão, interjeições, siglas e nomes próprios.
 - Resultado medido: **100% concluído** na visão que conta o inglês mantido por decisão como concluído, e **99,02% estritamente em português** na visão que só conta português. Os dois números são declarados na tabela abaixo.
 
+### V6.5 — Final: DLC completo (Escravo)
+- O Arthur achou, jogando, uma fala da Masha (DLC) em inglês. A causa: **57 arquivos de diálogo de DLC nunca estiveram no pacote** — não era resíduo dentro dos arquivos, eram arquivos inteiros faltando (missão de herói e ascensão da Ino, missão de herói da Masha e desafios nq5001–5003), por isso as auditorias anteriores davam 0 resíduo medindo só o pacote. O "100%" da V6.4 valia só para o universo do pacote; com o DLC, era cerca de 98,9%.
+- Os 57 arquivos foram extraídos do jogo/DLC do próprio Arthur e as **814 falas traduzidas** (809 células; um arquivo vazio incluído como original), mais 5 títulos genéricos de NPC que tinham escapado.
+- Revisões a pedido do Arthur, testando no Switch: caixa de texto (41 falas estouravam legenda/diálogo — requebradas para a largura real, 814/814 dentro do limite, nenhuma fala cortada) e fidelidade (repetições, interjeições e cláusulas restauradas, ex.: "Oh, minha nossa, minha nossa." e "Que eu, moi, esta que vos fala, não posso acompanhá-los?"; o francês da Masha mantido).
+- **Certeza total provada:** lista de todos os BDAT do jogo do Arthur (base + update 2.2.1 + DLC 1–4) comparada nome a nome com o pacote — nenhum texto exibível fora da V6.5; as tabelas raiz de dados (btl, des, dlc, evt, fld, map, mnu, prg, qst, sys, zzz) foram abertas por dentro e só contêm IDs internos, sem texto exibível.
+- Crédito na tela inicial atualizado para V6.5. Testada e aprovada pelo Arthur no Switch.
+
 ## Porcentagem traduzida por categoria
 
-Medição célula a célula sobre a V6.4 Final: 71.176 textos visíveis ao jogador, dos quais 64 são placeholders não exibidos (DUMMY/japonês), restando **71.112 textos medidos**. Cada texto foi classificado em: **(a)** em português; **(b)** inglês mantido por decisão do Arthur (Blade/Drivers, nomes de inimigos/espécies, loanwords/jargão, interjeições, siglas e nomes próprios); **(c)** inglês residual não decidido; **(d)** neutro/sem idioma (símbolos e nomes inventados sem componente inglês). Na V6.4, **(c) = 0**: não sobrou inglês residual.
+Medição célula a célula sobre a V6.5 Final: 71.985 textos visíveis ao jogador, dos quais 64 são placeholders não exibidos (DUMMY/japonês), restando **71.921 textos medidos** (medição da V6.4 acrescida das 809 células de DLC traduzidas na V6.5). Cada texto foi classificado em: **(a)** em português; **(b)** inglês mantido por decisão do Arthur (Blade/Drivers, nomes de inimigos/espécies, loanwords/jargão, interjeições, siglas e nomes próprios); **(c)** inglês residual não decidido; **(d)** neutro/sem idioma (símbolos e nomes inventados sem componente inglês). Na V6.5, **(c) = 0**: não sobrou inglês residual.
 
 A porcentagem é declarada pelos **dois pontos de vista**:
 
 - **Visão decisão — 100% concluído:** conta (a)+(b) sobre (a)+(b)+(c). O inglês que resta é só o que o Arthur decidiu manter.
-- **Visão estrita — 99,02% em português:** conta só (a) sobre (a)+(b)+(c). Os 0,98% restantes são as 686 células mantidas em inglês por decisão.
+- **Visão estrita — 99,03% em português:** conta só (a) sobre (a)+(b)+(c). Os 0,97% restantes são as 686 células mantidas em inglês por decisão.
 
 | Categoria | Textos visíveis | (a) PT | (b) Mantido por decisão | (c) Resíduo | (d) Neutro | Estrita (só PT) | Decisão (concluído) |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -144,8 +152,8 @@ A porcentagem é declarada pelos **dois pontos de vista**:
 | Itens e nomes | 5.892 | 5.513 | 118 | 0 | 260 | 97,90% | 100% |
 | Menus e sistema | 3.748 | 3.569 | 53 | 0 | 106 | 98,54% | 100% |
 | Missões: nomes e descrições | 1.695 | 1.688 | 3 | 0 | 4 | 99,82% | 100% |
-| DLC | 405 | 402 | 3 | 0 | 0 | 99,26% | 100% |
-| **Total** | **71.176** | **69.169** | **686** | **0** | **1.257** | **99,02%** | **100%** |
+| DLC | 1.214 | 1.211 | 3 | 0 | 0 | 99,75% | 100% |
+| **Total** | **71.985** | **69.978** | **686** | **0** | **1.257** | **99,03%** | **100%** |
 
 ## Prints
 
@@ -172,7 +180,7 @@ A porcentagem é declarada pelos **dois pontos de vista**:
 
 ## Instalação
 
-1. Baixe o zip da versão desejada (recomendado: **V6.4 Final**).
+1. Baixe o zip da versão desejada (recomendado: **V6.5 Final**).
 2. Passe o zip inteiro para o cartão SD — um arquivo só vai rápido; não tente passar os mais de 4 mil arquivos soltos pela rede. Nos testes foi usado o **FTPD** no Switch para transferir o zip.
 3. (Opcional, recomendado) Renomeie a pasta atual `atmosphere/contents/010074F013262000` para `010074F013262000_bak`, como backup para voltar atrás em segundos.
 4. No **DBI**, abra o zip com **A** — dentro dele aparece a pasta `atmosphere`. Pressione **+** sobre ela e escolha **Copy**. Volte para a **raiz do cartão SD**, pressione **+** e escolha **Paste**. A pasta `atmosphere` mescla com a sua e os arquivos caem em `atmosphere/contents/010074F013262000/...`. (Foi o método que funcionou nos testes; o NX-Shell não extraiu o zip.)
@@ -206,7 +214,8 @@ A porcentagem é declarada pelos **dois pontos de vista**:
 | `TraduXC3V6.1.zip` | V6.1 — correção ortográfica (24 células), 99,9% | `6a5c6d30167e009fd9c7341d50a00d4cfaf5e69d7ba0253c8ac28bc4a4ec486a` |
 | `TraduXC3V6.2.zip` | V6.2 — auditoria profunda (940 células), 99,9% | `9fa502248c8938622115c35fd3b06cbce05a68b02ce3ee17343d4c99042cf007` |
 | `TraduXC3V6.3.zip` | V6.3 — resíduo em inglês traduzido (505 células) | `e2fb2fe87ddc38fb5fea52173dd04257abf9cc2979b4462312e518707efd6d0c` |
-| `TraduXC3V6.4.zip` | V6.4 Final — últimas 136 células de resíduo corrigidas; 100% concluído (decisão) / 99,02% estritamente em PT | `b2a21f2197a2aacebc0f93c98180d2abfb55636eb4720b4d1399de1f984dcd3c` |
+| `TraduXC3V6.4.zip` | V6.4 — últimas 136 células de resíduo corrigidas; 100% concluído (decisão) / 99,02% estritamente em PT | `b2a21f2197a2aacebc0f93c98180d2abfb55636eb4720b4d1399de1f984dcd3c` |
+| `TraduXC3V6.5.zip` | V6.5 Final — DLC completo (57 arquivos, 814 falas), fidelidade e caixa de texto revisadas; 100% concluído (decisão) / 99,03% estritamente em PT | `b903e4548d9145ac46f7cfb4bfd29028b0b029cdc71280885e0b01d57e3935da` |
 
 ## Reportar problemas
 
