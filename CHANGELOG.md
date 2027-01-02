@@ -1,6 +1,9 @@
 # Changelog
 
-## V6.4 Final — 31/12/2026 (Escravo)
+## V6.5 Final — 01/01/2027 (Escravo)
+- Fala da Masha (DLC) em inglês achada pelo Arthur jogando revelou 57 arquivos de diálogo de DLC que nunca estiveram no pacote (Ino, Masha, desafios nq5001–5003): 814 falas traduzidas a partir dos arquivos originais extraídos do jogo dele, mais 5 títulos genéricos de NPC. Revisões de caixa de texto (41 falas estouravam legenda/diálogo; 814/814 dentro do limite) e de fidelidade (repetições/interjeições/cláusulas restauradas, francês da Masha mantido), testadas por ele no Switch. Cobertura provada nome a nome contra base + update 2.2.1 + DLC 1–4, tabelas raiz de dados abertas por dentro (só IDs internos): nenhum texto exibível fora do pacote. Porcentagem pelos dois pontos de vista: 100% concluído contando o inglês mantido por decisão e 99,03% estritamente em português. Somente a última versão lançada leva o nome "Final", especificando a versão.
+
+## V6.4 — 31/12/2026 (Escravo)
 - Medição correta da porcentagem traduzida, refeita do zero célula a célula sobre os textos visíveis ao jogador (71.112 textos medidos), achou 136 células de inglês residual que nenhuma auditoria anterior tinha listado; as 136 foram corrigidas seguindo as decisões do Arthur (traduzidos frases, títulos, lugares, itens e rótulos de sistema; mantidos Blade/Blades e Driver/Drivers, nomes de inimigos/espécies, loanwords, interjeições, siglas e nomes próprios). Porcentagem declarada pelos dois pontos de vista: 100% concluído contando o inglês mantido por decisão e 99,02% estritamente em português. Somente a última versão lançada leva o nome "Final", especificando a versão.
 
 ## V6.3 — 31/12/2026 (Escravo)
